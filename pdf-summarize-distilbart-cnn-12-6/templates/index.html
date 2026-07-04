@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>PDF Summarizer</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI PDF Summarizer</h1>
+
+        <input
+            type="file"
+            id="pdfFile"
+            accept=".pdf"
+        >
+
+        <button
+            onclick="uploadPDF()"
+        >
+            Summarize
+        </button>
+
+        <div
+            id="loading"
+        >
+            Generating summary...
+        </div>
+
+        <h2>Summary</h2>
+
+        <div id="summary">
+
+        </div>
+
+    </div>
+
+    <script
+        src="/static/script.js"
+    ></script>
+
+</body>
+
+</html>
